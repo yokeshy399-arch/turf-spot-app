@@ -1,0 +1,20 @@
+﻿.env
+.env.*
+!.env.example
+
+node_modules/
+.vercel/
+
+*.log
+npm-debug.log*
+
+*.dump
+*.sql.backup
+
+.DS_Store
+Thumbs.db
+
+# Local development files
+.idea/
+check-supabase.js
+verify-supabase.js
